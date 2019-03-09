@@ -43,4 +43,4 @@ var deliveryQuoteArgs = new PostmatesDeliveryQuoteArgs()
 
 var deliveryQuote = await client.GetDeliveryQuoteAsync(deliveryQuoteArgs);
 ```
-Look [HERE](https://github.com/LoopieLLC/Postmates.NET/Test/Test.Postmates.NET/Integration.cs) for some more examples on using the client.
+Look [HERE](https://github.com/LoopieLLC/Postmates.NET/blob/master/Test/Test.Postmates.NET/Integration.cs) for some more examples on using the client.
