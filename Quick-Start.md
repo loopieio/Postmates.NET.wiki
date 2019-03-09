@@ -1,6 +1,8 @@
 Quick Start
 
 # Install
+You can install with NuGet in Visual Studio.
+
 `PM> Install-Package Postmates.NET`
 
 # Configure the client
